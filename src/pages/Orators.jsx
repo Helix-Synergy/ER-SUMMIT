@@ -27,7 +27,7 @@ const Orators = () => {
           Meet Our Distinguished Orators
         </h2>
         <p className="w-full md:w-2/3 text-sm md:text-base text-slate-600">
-International emergency care professionals, intensivists, trauma surgeons, and healthcare innovators advancing critical care excellence, emergency preparedness, and cutting-edge clinical practices at ER-SUMMIT-2026.
+International emergency care professionals, intensivists, trauma surgeons, and healthcare innovators advancing critical care excellence, emergency preparedness, and cutting-edge clinical practices at ER-SUMMIT-2027.
         </p>
       </div>
 

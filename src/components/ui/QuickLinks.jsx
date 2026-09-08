@@ -66,7 +66,7 @@ const QuickLinks = () => {
               href={href}
               target="_blank"
               rel="noopener noreferrer"
-              download="Er-Summit.pdf"
+              download="ER_Sum 2027.pdf"
               onMouseEnter={() => setHoveredId(id)}
               onMouseLeave={() => setHoveredId(null)}
               className={classes}

@@ -63,8 +63,8 @@ const BrochureDownload = () => {
 
         // Trigger brochure download after successful submission
         const link = document.createElement("a");
-        link.href = "/ER_Summit.pdf"; 
-        link.setAttribute("download", "ER_Summit.pdf");
+        link.href = "/ER_Sum 2027.pdf"; // Make sure this path is correct
+        link.setAttribute("download", "ER_Sum 2027.pdf");
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);

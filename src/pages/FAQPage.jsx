@@ -10,22 +10,22 @@ const faqLinks = {
 
 export const faqData = [
   {
-    question: "What is ER-SUMMIT-2026?",
+    question: "What is ER-SUMMIT-2027?",
     answer:
-      "ER-SUMMIT-2026, officially titled the “Critical & Emergency Care Summit”, is a premier international healthcare conference organized by Helix Conferences. The summit brings together emergency physicians, critical care specialists, nurses, trauma experts, researchers, and healthcare professionals to advance excellence in emergency medicine, critical care, and lifesaving clinical practices.",
+      "ER-SUMMIT-2027, officially titled the “Critical & Emergency Care Summit”, is a premier international healthcare conference organized by Helix Conferences. The summit brings together emergency physicians, critical care specialists, nurses, trauma experts, researchers, and healthcare professionals to advance excellence in emergency medicine, critical care, and lifesaving clinical practices.",
   },
   {
-    question: "When and where will ER-SUMMIT-2026 take place?",
+    question: "When and where will ER-SUMMIT-2027 take place?",
     answer:
-      "ER-SUMMIT-2026 will be held on November 19–20, 2026, in Dubai, UAE.",
+      "ER-SUMMIT-2027 will be held on August 23-24, 2027, in Dubai, UAE.",
   },
   {
-    question: "What are the key highlights of ER-SUMMIT-2026?",
+    question: "What are the key highlights of ER-SUMMIT-2027?",
     answer:
       "Global keynote sessions, advanced emergency and critical care workshops, trauma and resuscitation training, case-based discussions, clinical simulations, research presentations, panel discussions, hands-on learning sessions, professional networking, and emergency care excellence recognition.",
   },
   {
-    question: "What topics and tracks are covered at ER-SUMMIT-2026?",
+    question: "What topics and tracks are covered at ER-SUMMIT-2027?",
     answer: (
       <>
         Explore the complete list of conference tracks here:{" "}
@@ -35,7 +35,7 @@ export const faqData = [
           rel="noopener noreferrer"
           className="text-blue-600 underline"
         >
-          ER-SUMMIT-2026 Tracks
+          ER-SUMMIT-2027 Tracks
         </a>
         .
       </>
@@ -87,14 +87,14 @@ export const faqData = [
       "Standard presentation slots are typically 15–20 minutes, including Q&A. Final presentation guidelines will be shared upon acceptance.",
   },
   {
-    question: "Who should attend ER-SUMMIT-2026?",
+    question: "Who should attend ER-SUMMIT-2027?",
     answer:
       "Emergency physicians, critical care specialists, ICU and ER nurses, trauma surgeons, anesthesiologists, paramedics, clinical educators, researchers, hospital administrators, policymakers, and healthcare professionals involved in emergency and critical care.",
   },
   {
     question: "How many participants are expected?",
     answer:
-      "ER-SUMMIT-2026 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
+      "ER-SUMMIT-2027 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
   },
   {
     question: "Can I submit multiple abstracts?",

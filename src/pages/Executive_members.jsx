@@ -29,7 +29,7 @@ const Executive_members = () => {
           Meet Our Distinguished Panel Members
         </h2>
         <p className="w-full md:w-2/3 text-sm md:text-base text-slate-600">
-Leading global emergency medicine specialists, critical care physicians, trauma experts, and healthcare leaders shaping the future of acute care, rapid response, and life-saving innovations at ER-SUMMIT-2026.
+Leading global emergency medicine specialists, critical care physicians, trauma experts, and healthcare leaders shaping the future of acute care, rapid response, and life-saving innovations at ER-SUMMIT-2027.
         </p>
       </div>
 
