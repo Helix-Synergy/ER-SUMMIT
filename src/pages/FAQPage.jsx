@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will ER-SUMMIT-2027 take place?",
     answer:
-      "ER-SUMMIT-2027 will be held on August 23-24, 2027, in Dubai, UAE.",
+      "ER-SUMMIT-2027 will be held on November 19–20, 2027, in Dubai, UAE",
   },
   {
     question: "What are the key highlights of ER-SUMMIT-2027?",
