@@ -27,7 +27,7 @@ const Home = () => {
           </div>
 
           <h1 className="text-3xl md:text-6xl my-4 w-full md:w-[90vw] text-white">
-Critical & Emergency Care Summit       </h1>
+Emergency Response & Critical Care Summit       </h1>
 
           <p className="text-2xl md:text-5xl text-accent">
    ER-SUMMIT-2027

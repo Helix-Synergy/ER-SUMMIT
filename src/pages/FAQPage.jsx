@@ -12,7 +12,7 @@ export const faqData = [
   {
     question: "What is ER-SUMMIT-2027?",
     answer:
-      "ER-SUMMIT-2027, officially titled the “Critical & Emergency Care Summit”, is a premier international healthcare conference organized by Helix Conferences. The summit brings together emergency physicians, critical care specialists, nurses, trauma experts, researchers, and healthcare professionals to advance excellence in emergency medicine, critical care, and lifesaving clinical practices.",
+      "ER-SUMMIT-2027, officially titled the “Emergency Response & Critical Care Summit”, is a premier international healthcare conference organized by Helix Conferences. The summit brings together emergency physicians, critical care specialists, nurses, trauma experts, researchers, and healthcare professionals to advance excellence in emergency medicine, critical care, and lifesaving clinical practices.",
   },
   {
     question: "When and where will ER-SUMMIT-2027 take place?",
